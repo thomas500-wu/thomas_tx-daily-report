@@ -60,7 +60,7 @@
   <div class="sub">
     交易日 2026-11-27
     <span class="badge">日盤收後 · 夜盤預測</span>
-    <span class="badge">最後更新 2026-12-01 04:27</span>
+    <span class="badge">最後更新 2026-12-01 07:30</span>
     <span class="badge" style="background:#3a2a12;border-color:#7a5a1a;color:#ffce7a">⚠ 期交所 OpenAPI 最新僅到 2026-11-27（預期 2026-11-30；非休市即為更新延遲，稍後排程會自動補上）</span>
   </div>
 </header>
@@ -74,8 +74,8 @@
     <div class="cell"><div class="k">當日區間</div><div class="v sm">602 點</div></div>
     <div class="cell"><div class="k">高 / 低</div><div class="v sm">39,652 / 39,050</div></div>
     <div class="cell"><div class="k">夜盤收盤</div><div class="v sm flat">39,492 (+0)</div></div>
-    <div class="cell"><div class="k">加權指數收盤</div><div class="v sm up">39,308 (+0.40%)</div></div>
-    <div class="cell"><div class="k">期現價差</div><div class="v sm">+42</div></div>
+    <div class="cell"><div class="k">加權指數收盤</div><div class="v sm up">41,120 (+4.61%)</div></div>
+    <div class="cell"><div class="k">期現價差</div><div class="v sm">-1,770</div></div>
     <div class="cell"><div class="k">樞紐點 Pivot</div><div class="v sm">39,351</div></div>
   </div>
 </section>
@@ -86,8 +86,8 @@
   <div class="radar-wrap">
     <div class="chartbox radar"><canvas id="radar"></canvas></div>
     <div class="senti-label">
-      <div class="pill">44%</div>
-      <div>偏空整理</div>
+      <div class="pill">33%</div>
+      <div>偏空</div>
     </div>
   </div>
 </section>
@@ -131,8 +131,8 @@
 <section>
   <h2>選擇權籌碼</h2>
   <div class="grid g4">
-    <div class="cell"><div class="k">Put/Call 量比</div><div class="v sm">82.1</div></div>
-    <div class="cell"><div class="k">Put/Call OI 比</div><div class="v sm">46.7</div></div>
+    <div class="cell"><div class="k">Put/Call 量比</div><div class="v sm">97.6</div></div>
+    <div class="cell"><div class="k">Put/Call OI 比</div><div class="v sm">60.4</div></div>
     <div class="cell"><div class="k">最大 Call OI（壓力）</div><div class="v sm">—</div><div class="k">— 口</div></div>
     <div class="cell"><div class="k">最大 Put OI（支撐）</div><div class="v sm">—</div><div class="k">— 口</div></div>
   </div>
@@ -198,7 +198,7 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script>
-const RADAR = {"labels": ["外資期貨淨部位", "外資單日進出", "價格位階", "期現價差", "選擇權 P/C", "短期動能"], "values": [0, 50, 50, 67, 0, 100]};
+const RADAR = {"labels": ["外資期貨淨部位", "外資單日進出", "價格位階", "期現價差", "選擇權 P/C", "短期動能"], "values": [0, 50, 50, 0, 0, 100]};
 const KLINE = {"n": 30, "labels": ["10-15", "10-16", "10-19", "10-20", "10-21", "10-22", "10-27", "10-28", "10-29", "10-30", "11-02", "11-03", "11-04", "11-05", "11-06", "11-09", "11-10", "11-11", "11-12", "11-13", "11-16", "11-17", "11-18", "11-19", "11-20", "11-23", "11-24", "11-25", "11-26", "11-27"], "close": [46931.0, 47284.0, 46769.0, 46341.0, 46648.0, 46234.0, 46106.0, 47249.0, 46569.0, 45300.0, 45227.0, 43353.0, 43203.0, 41882.0, 39652.0, 41478.0, 42646.0, 44136.0, 43128.0, 43839.0, 40781.0, 40011.0, 40025.0, 38607.0, 35800.0, 36659.0, 40324.0, 38123.0, 39492.0, 39350.0]};
 const gridC = "#2c3a49", tickC = "#8b98a5";
 
