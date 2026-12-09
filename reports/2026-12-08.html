@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>台指期交易決策與分析儀表板 － 2026-12-08 今日展望</title>
+<title>台指期交易決策與分析儀表板 － 2026-12-08 夜盤預測</title>
 <style>
   :root{
     --bg:#0f1419; --panel:#1a222c; --panel2:#212c38; --line:#2c3a49;
@@ -56,11 +56,11 @@
 <div class="wrap">
 
 <header>
-  <h1>台指期交易決策與分析儀表板 － 2026-12-08 今日展望</h1>
+  <h1>台指期交易決策與分析儀表板 － 2026-12-08 夜盤預測</h1>
   <div class="sub">
     交易日 2026-12-08
-    <span class="badge">夜盤回顧 · 今日展望</span>
-    <span class="badge">最後更新 2026-12-09 23:11</span>
+    <span class="badge">日盤收後 · 夜盤預測</span>
+    <span class="badge">最後更新 2026-12-10 06:40</span>
     <span class="badge" style="background:#3a2a12;border-color:#7a5a1a;color:#ffce7a">⚠ 期交所 OpenAPI 最新僅到 2026-12-08（預期 2026-12-09；非休市即為更新延遲，稍後排程會自動補上）</span>
   </div>
 </header>
@@ -74,8 +74,8 @@
     <div class="cell"><div class="k">當日區間</div><div class="v sm">930 點</div></div>
     <div class="cell"><div class="k">高 / 低</div><div class="v sm">39,267 / 38,337</div></div>
     <div class="cell"><div class="k">夜盤收盤</div><div class="v sm down">38,534 (-377)</div></div>
-    <div class="cell"><div class="k">加權指數收盤</div><div class="v sm up">38,977 (+0.23%)</div></div>
-    <div class="cell"><div class="k">期現價差</div><div class="v sm">+66</div></div>
+    <div class="cell"><div class="k">加權指數收盤</div><div class="v sm down">38,633 (-0.88%)</div></div>
+    <div class="cell"><div class="k">期現價差</div><div class="v sm">+410</div></div>
     <div class="cell"><div class="k">樞紐點 Pivot</div><div class="v sm">38,882</div></div>
   </div>
 </section>
@@ -86,7 +86,7 @@
   <div class="radar-wrap">
     <div class="chartbox radar"><canvas id="radar"></canvas></div>
     <div class="senti-label">
-      <div class="pill">33%</div>
+      <div class="pill">37%</div>
       <div>偏空</div>
     </div>
   </div>
@@ -182,11 +182,7 @@
 <section>
   <h2>收盤後驗證</h2>
   
-  <div class="grid g3">
-    <div class="cell"><div class="k">實際走勢</div><div class="v sm">開 39,041 → 高 39,391 → 低 38,326 → 收 38,534</div></div>
-    <div class="cell"><div class="k">實際波動區間</div><div class="v sm">38,326 – 39,391（寬 1,065 點）</div></div>
-    <div class="cell"><div class="k">方向命中</div><div class="v sm">✅ 命中(預測偏空，夜盤實際跌)；落在 ATR 主區間（37,038–41,048）</div></div>
-  </div>
+  <div class="placeholder">待收盤後由隔日 06:30 的排程回填（Phase 2）。</div>
   
 </section>
 
@@ -202,7 +198,7 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script>
-const RADAR = {"labels": ["外資期貨淨部位", "外資單日進出", "價格位階", "期現價差", "選擇權 P/C", "短期動能"], "values": [0, 49, 71, 78, 0, 0]};
+const RADAR = {"labels": ["外資期貨淨部位", "外資單日進出", "價格位階", "期現價差", "選擇權 P/C", "短期動能"], "values": [0, 49, 71, 100, 0, 0]};
 const KLINE = {"n": 30, "labels": ["10-28", "10-29", "10-30", "11-02", "11-03", "11-04", "11-05", "11-06", "11-09", "11-10", "11-11", "11-12", "11-13", "11-16", "11-17", "11-18", "11-19", "11-20", "11-23", "11-24", "11-25", "11-26", "11-27", "11-30", "12-01", "12-02", "12-03", "12-04", "12-07", "12-08"], "close": [47249.0, 46569.0, 45300.0, 45227.0, 43353.0, 43203.0, 41882.0, 39652.0, 41478.0, 42646.0, 44136.0, 43128.0, 43839.0, 40781.0, 40011.0, 40025.0, 38607.0, 35800.0, 36659.0, 40324.0, 38123.0, 39492.0, 39350.0, 41250.0, 41536.0, 41117.0, 42022.0, 40682.0, 38911.0, 39043.0]};
 const gridC = "#2c3a49", tickC = "#8b98a5";
 
